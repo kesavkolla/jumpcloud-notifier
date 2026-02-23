@@ -1,0 +1,17 @@
+[package]
+name = "jumpcloud-notifier"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+ksni = "0.3"
+tiny-skia = "0.11"
+notify-rust = "4"
+chrono = "0.4"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+config = { version = "0.15", features = ["toml"] }
+serde = { version = "1", features = ["derive"] }
+dirs = "6"
+lazy_static = "1"
